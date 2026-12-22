@@ -3,13 +3,13 @@
 # ---Stations---
 
 stations= [
-    "KNJOCEAN178",
-    "KNJMANAH7"
+    "KNJNEWEG38"
 ]
 
 # --Error Protections--
 max_retries = 5
-backoff_factor = 3
+backoff_factor = 8
 
 URL = "http://127.0.0.1:8000/example_api"
-API_KEY = "smth"
+API_KEY = ""
+wu_base_url = "https://www.wunderground.com/"

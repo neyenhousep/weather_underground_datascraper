@@ -263,8 +263,8 @@ with sync_playwright() as p:
     page = ctx.new_page()
 
 
-    start_date = datetime(2020, 2, 15, 0)
-    end_date = datetime(2024, 12, 31, 23)
+    start_date = datetime(2026, 9, 21, 22)
+    end_date = datetime(2026, 12, 21, 22)
 
     stop_after = 90 # # of empty days before end
 
@@ -282,7 +282,7 @@ with sync_playwright() as p:
                 misses=0
                 continue
             print(date)
-            raw = scrape(page, f"{cfg.wu_base_url}{station}/table/{date}/{date}/daily", date)
+            raw = scrape(page, f"https://www.wunderground.com/dashboard/pws/KNJNEWEG38/table/{date}/{date}/daily", date)
         
             if not raw:
                 misses += 1
