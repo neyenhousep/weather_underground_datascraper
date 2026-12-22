@@ -83,7 +83,7 @@ def scrape(station_id):
     for attempt in range(cfg.max_retries): # Try as many times as configured
         try: 
             # base url           
-            url = f'{cfg.wu_base_url}{station_id}'
+            url = f'https://www.wunderground.com/dashboard/pws/KNJNEWEG38'
 
 
             # Get time

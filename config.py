@@ -12,4 +12,4 @@ backoff_factor = 8
 
 URL = "http://127.0.0.1:8000/example_api"
 API_KEY = ""
-wu_base_url = "https://www.wunderground.com/"
+wu_base_url = "http://127.0.0.1:8000/example_api"
